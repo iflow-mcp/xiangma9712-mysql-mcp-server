@@ -1,5 +1,5 @@
 {
-  "name": "mcp-mysql",
+  "name": "@iflow-mcp/mcp-mysql",
   "version": "1.0.3",
   "description": "MCP server for MySQL operations",
   "main": "dist/index.js",
